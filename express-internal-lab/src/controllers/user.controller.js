@@ -14,7 +14,7 @@ export const getUser = async (request,response) => {
         }
     ]
     response.status(200).send({
-        success: false,
+        success: true,
         count: users.length,
         data: users
     })
