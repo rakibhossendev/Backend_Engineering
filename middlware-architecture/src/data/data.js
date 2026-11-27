@@ -1,0 +1,222 @@
+export const users = [
+    {
+        id: 101,
+        name: "Rakib Hossen",
+        email: "rakib@example.com",
+        role: "admin",
+        age: 21,
+        isActive: true,
+        department: "Management",
+        permissions: ["read", "write", "update", "delete", "manage_users"],
+        createdAt: "2025-01-10"
+    },
+    {
+        id: 102,
+        name: "Sakib Ahmed",
+        email: "sakib@example.com",
+        role: "moderator",
+        age: 23,
+        isActive: true,
+        department: "Content",
+        permissions: ["read", "write", "update"],
+        createdAt: "2025-02-15"
+    },
+    {
+        id: 103,
+        name: "Nusrat Jahan",
+        email: "nusrat@example.com",
+        role: "user",
+        age: 22,
+        isActive: true,
+        department: "General",
+        permissions: ["read"],
+        createdAt: "2025-03-20"
+    },
+    {
+        id: 104,
+        name: "Tanvir Hasan",
+        email: "tanvir@example.com",
+        role: "user",
+        age: 24,
+        isActive: false,
+        department: "General",
+        permissions: ["read"],
+        createdAt: "2025-04-05"
+    },
+    {
+        id: 105,
+        name: "Mehedi Hasan",
+        email: "mehedi@example.com",
+        role: "moderator",
+        age: 25,
+        isActive: true,
+        department: "Support",
+        permissions: ["read", "write", "update"],
+        createdAt: "2025-04-18"
+    },
+    {
+        id: 106,
+        name: "Ayesha Rahman",
+        email: "ayesha@example.com",
+        role: "user",
+        age: 20,
+        isActive: true,
+        department: "General",
+        permissions: ["read"],
+        createdAt: "2025-05-01"
+    },
+    {
+        id: 107,
+        name: "Fahim Ahmed",
+        email: "fahim@example.com",
+        role: "admin",
+        age: 28,
+        isActive: true,
+        department: "Management",
+        permissions: ["read", "write", "update", "delete", "manage_users"],
+        createdAt: "2025-05-12"
+    },
+    {
+        id: 108,
+        name: "Sumaiya Akter",
+        email: "sumaiya@example.com",
+        role: "user",
+        age: 21,
+        isActive: true,
+        department: "General",
+        permissions: ["read"],
+        createdAt: "2025-06-10"
+    },
+    {
+        id: 109,
+        name: "Imran Hossain",
+        email: "imran@example.com",
+        role: "moderator",
+        age: 26,
+        isActive: false,
+        department: "Content",
+        permissions: ["read", "write", "update"],
+        createdAt: "2025-06-25"
+    },
+    {
+        id: 110,
+        name: "Sadia Islam",
+        email: "sadia@example.com",
+        role: "user",
+        age: 23,
+        isActive: true,
+        department: "General",
+        permissions: ["read"],
+        createdAt: "2025-07-03"
+    },
+    {
+        id: 111,
+        name: "Arif Hossain",
+        email: "arif@example.com",
+        role: "user",
+        age: 27,
+        isActive: true,
+        department: "General",
+        permissions: ["read"],
+        createdAt: "2025-07-15"
+    },
+    {
+        id: 112,
+        name: "Mim Akter",
+        email: "mim@example.com",
+        role: "moderator",
+        age: 22,
+        isActive: true,
+        department: "Support",
+        permissions: ["read", "write", "update"],
+        createdAt: "2025-08-01"
+    },
+    {
+        id: 113,
+        name: "Shakil Ahmed",
+        email: "shakil@example.com",
+        role: "user",
+        age: 24,
+        isActive: false,
+        department: "General",
+        permissions: ["read"],
+        createdAt: "2025-08-12"
+    },
+    {
+        id: 114,
+        name: "Jannatul Ferdous",
+        email: "jannatul@example.com",
+        role: "admin",
+        age: 30,
+        isActive: true,
+        department: "Management",
+        permissions: ["read", "write", "update", "delete", "manage_users"],
+        createdAt: "2025-08-20"
+    },
+    {
+        id: 115,
+        name: "Rifat Karim",
+        email: "rifat@example.com",
+        role: "user",
+        age: 19,
+        isActive: true,
+        department: "General",
+        permissions: ["read"],
+        createdAt: "2025-09-05"
+    },
+    {
+        id: 116,
+        name: "Farhan Kabir",
+        email: "farhan@example.com",
+        role: "moderator",
+        age: 25,
+        isActive: true,
+        department: "Content",
+        permissions: ["read", "write", "update"],
+        createdAt: "2025-09-18"
+    },
+    {
+        id: 117,
+        name: "Nabila Islam",
+        email: "nabila@example.com",
+        role: "user",
+        age: 22,
+        isActive: true,
+        department: "General",
+        permissions: ["read"],
+        createdAt: "2025-10-02"
+    },
+    {
+        id: 118,
+        name: "Hasan Mahmud",
+        email: "hasan@example.com",
+        role: "user",
+        age: 26,
+        isActive: false,
+        department: "General",
+        permissions: ["read"],
+        createdAt: "2025-10-15"
+    },
+    {
+        id: 119,
+        name: "Tanjila Akter",
+        email: "tanjila@example.com",
+        role: "moderator",
+        age: 24,
+        isActive: true,
+        department: "Support",
+        permissions: ["read", "write", "update"],
+        createdAt: "2025-11-01"
+    },
+    {
+        id: 120,
+        name: "Omar Faruk",
+        email: "omar@example.com",
+        role: "user",
+        age: 29,
+        isActive: true,
+        department: "General",
+        permissions: ["read"],
+        createdAt: "2025-11-15"
+    }
+];

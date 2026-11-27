@@ -5,6 +5,6 @@ import { getDashboard } from "../controller/admin.controller.js";
 const adminRouter = Router();
 
 
-adminRouter.get("/dashboard",authorization('admin'),getDashboard);
+adminRouter.get("/dashboard",authorization("admin"),getDashboard);
 
 export default adminRouter
