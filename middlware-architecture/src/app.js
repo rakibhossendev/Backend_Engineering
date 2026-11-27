@@ -4,6 +4,7 @@ import { requestContext } from "./middleware/request-context.js"
 import { authenticate } from "./middleware/auth.js"
 import  adminRouter  from "./routes/admin.route.js"
 import moderatorRouter from "./routes/moderrator.route.js"
+import userRouter from "./routes/user.route.js";
 
 const app = express();
 
@@ -14,6 +15,7 @@ app.use(requestContext)
 
 app.use("/api/admin", authenticate, adminRouter)
 app.use("/api/moderator",authenticate,moderatorRouter)
+app.use("/api/user",userRouter)
 
 app.use((error, req, res, next) => {
     console.error(error);

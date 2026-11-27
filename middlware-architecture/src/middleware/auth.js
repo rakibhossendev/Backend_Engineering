@@ -19,7 +19,6 @@ export function authenticate(req, res, next) {
     }
 
     console.log(`[RequestId] [${req.context.requestId}]`)
-    console.log(user)
     req.user = user
 
 

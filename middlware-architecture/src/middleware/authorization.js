@@ -11,11 +11,14 @@ export function authorization(...roles){
 
         
         if(!roles.includes(req.user.role)){
+            console.log("Warning: Your have not permission to access this data")
             return res.status(403).json({
                 success: false,
                 message: "Forbidden"
             })
         }
+
+        console.log(req.user)
         next()
     }
 }
