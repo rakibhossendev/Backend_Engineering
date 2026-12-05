@@ -1,13 +1,12 @@
-CREATE TABLE students (
+CREATE IF NOT EXISTS DATABASE practice_db;
+
+CREATE TABLE users(
     id SERIAL PRIMARY KEY,
-    name VARCHAR(100) NOT NULL,
-    email VARCHAR(150) UNIQUE,
-    age INT
-);
+    name VARCHAR(30),
+    email VARCHAR(50) UNIQUE,
+    age INT,
+    address TEXT
+)
 
-INSERT INTO students (name, email, age)
-VALUES
-('Rakib', 'rakib@example.com', 21),
-('Rahim', 'rahim@example.com', 22);
 
-SELECT * FROM students;
+SELECT * FROM users;
