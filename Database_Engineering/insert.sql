@@ -1,0 +1,63 @@
+CREATE DATABASE polytechnic
+CREATE TABLE students (
+    id SERIAL PRIMARY KEY,
+    name VARCHAR(30),
+    email VARCHAR(50) NOT NULL UNIQUE,
+    age INT CHECK (age >= 18),
+    createAt DATE DEFAULT CURRENT_DATE
+);
+
+
+INSERT INTO students (name, email, age) VALUES
+('TANVIR AHMED', 'tanvir.ahmed02@gmail.com', 20),
+('NUSRAT JAHAN', 'nusrat.jahan03@gmail.com', 21),
+('MEHEDI HASAN', 'mehedi.hasan04@gmail.com', 22),
+('SADIA ISLAM', 'sadia.islam05@gmail.com', 18),
+('ARIFUL ISLAM', 'ariful.islam06@gmail.com', 23),
+('FARHANA AKTER', 'farhana.akter07@gmail.com', 20),
+('SHAKIB AL HASAN', 'shakib.hasan08@gmail.com', 24),
+('TASNIM TABASSUM', 'tasnim.tabassum09@gmail.com', 19),
+('MAHMUDUL HASAN', 'mahmudul.hasan10@gmail.com', 21),
+('JANNATUL FERDOUS', 'jannatul.ferdous11@gmail.com', 22),
+('NAFISA ANJUM', 'nafisa.anjum12@gmail.com', 18),
+('SAJIDUL KARIM', 'sajidul.karim13@gmail.com', 25),
+('RAFIDUL ISLAM', 'rafidul.islam14@gmail.com', 20),
+('SUMIYA AKTER', 'sumiya.akter15@gmail.com', 19),
+('TOWHIDUL ISLAM', 'towhidul.islam16@gmail.com', 23),
+('FARIHA SULTANA', 'fariha.sultana17@gmail.com', 21),
+('NAIMUR RAHMAN', 'naimur.rahman18@gmail.com', 22),
+('MUSHFIQUR RAHIM', 'mushfiqur.rahim19@gmail.com', 24),
+('SABRINA SULTANA', 'sabrina.sultana20@gmail.com', 20),
+('ASIF MAHMUD', 'asif.mahmud21@gmail.com', 19),
+('SANJIDA AKTER', 'sanjida.akter22@gmail.com', 18),
+('TARIQUL ISLAM', 'tariqul.islam23@gmail.com', 26),
+('MARIA RAHMAN', 'maria.rahman24@gmail.com', 21),
+('KAMRUL HASAN', 'kamrul.hasan25@gmail.com', 22),
+('SHARMIN AKTER', 'sharmin.akter26@gmail.com', 20),
+('ZAHIDUL ISLAM', 'zahidul.islam27@gmail.com', 23),
+('RUKAIYA ISLAM', 'rukaiya.islam28@gmail.com', 19),
+('FAISAL AHMED', 'faisal.ahmed29@gmail.com', 25),
+('TANZINA AKTER', 'tanzina.akter30@gmail.com', 21),
+('HABIBUR RAHMAN', 'habibur.rahman31@gmail.com', 24),
+('NISHAT TASNIM', 'nishat.tasnim32@gmail.com', 18),
+('SHAHRIAR KABIR', 'shahriar.kabir33@gmail.com', 22),
+('MALIHAT TABASSUM', 'malihat.tabassum34@gmail.com', 20),
+('MONIRUL ISLAM', 'monirul.islam35@gmail.com', 23),
+('AFRIN SULTANA', 'afrin.sultana36@gmail.com', 19),
+('SAIFUL ISLAM', 'saiful.islam37@gmail.com', 27),
+('ISRAT JAHAN', 'israt.jahan38@gmail.com', 21),
+('ASHRAFUL ALAM', 'ashraful.alam39@gmail.com', 22),
+('NARGIS AKTER', 'nargis.akter40@gmail.com', 20),
+('REZAUL KARIM', 'rezaul.karim41@gmail.com', 25),
+('MARIUM AKTER', 'marium.akter42@gmail.com', 19),
+('SOHEL RANA', 'sohel.rana43@gmail.com', 24),
+('TASFIA ISLAM', 'tasfia.islam44@gmail.com', 18),
+('IMRAN HOSSAIN', 'imran.hossain45@gmail.com', 21),
+('SUBORNA AKTER', 'suborna.akter46@gmail.com', 22),
+('AL AMIN HOSSAIN', 'alamin.hossain47@gmail.com', 23),
+('FATEMA TUZ ZOHRA', 'fatema.zohra48@gmail.com', 20),
+('NURUL ISLAM', 'nurul.islam49@gmail.com', 26),
+('SADIYA AFRIN', 'sadiya.afrin50@gmail.com', 19);
+
+
+SELECT * FROM students;
